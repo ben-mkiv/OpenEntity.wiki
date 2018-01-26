@@ -1,0 +1,6 @@
+# Entity Controller
+## OpenComputer Component
+
+### features:
+* access to move functions (requires [Authority Interface](Interface_Authority))
+* set custom entity name (requires [Authority Interface](Interface_Authority))
