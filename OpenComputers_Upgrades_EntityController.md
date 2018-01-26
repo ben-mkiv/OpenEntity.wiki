@@ -1,5 +1,5 @@
 # Entity Controller
-## OpenComputer Component
+OpenComputer Component
 
 ### features:
 * access to move functions (requires [Authority Interface](Interface_Authority))
