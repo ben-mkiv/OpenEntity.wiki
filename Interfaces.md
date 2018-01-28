@@ -1,4 +1,4 @@
-![Interfaces](https://i.imgur.com/6qTdCDh.png)
+![Interfaces](https://i.imgur.com/MJv5XpD.png)
 
 ## Interfaces
 * [Authority](Interface_Authority)
