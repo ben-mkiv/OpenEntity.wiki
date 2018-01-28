@@ -1,3 +1,5 @@
+![Interfaces](https://i.imgur.com/6qTdCDh.png)
+
 ## Interfaces
 * [Authority](Interface_Authority)
 * [Cosmetic](Interface_Cosmetic)
