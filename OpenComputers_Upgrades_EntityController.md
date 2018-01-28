@@ -1,3 +1,5 @@
+![Entity Controller](https://i.imgur.com/TPC550E.png)
+
 # Entity Controller
 OpenComputer Component
 
