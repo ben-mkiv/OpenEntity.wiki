@@ -8,7 +8,7 @@ OpenComputer Component
 * set custom entity name (requires [Authority Interface](Interface_Authority))
 
 ### teleport methods
-access to teleport functions (requires [Teleport Interface](Interface_Teleport))
+access to teleport functions requires [Teleport Interface](Interface_Teleport)
 
 * (boolean) `entityController.teleport(x, y, z)`
 * (integer) `entityController.getFuel()`
