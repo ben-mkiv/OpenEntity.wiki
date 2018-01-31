@@ -3,9 +3,11 @@
 # Entity Controller
 OpenComputer Component
 
-### features:
-* access to move functions (requires [Authority Interface](Interface_Authority))
-* set custom entity name (requires [Authority Interface](Interface_Authority))
+### authority methods
+* `entityController.moveXYZ(x, y, z)` (absolute path finding)
+* `entityController.move(x, y, z)` (relative path finding)
+* `entityController.setName("potato")`
+
 
 ### teleport methods
 access to teleport functions requires [Teleport Interface](Interface_Teleport)
