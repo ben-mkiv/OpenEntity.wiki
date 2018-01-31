@@ -3,3 +3,5 @@
 
 
 interface to interact with entities, rightclick a mob with the tool to open the OpenEntity GUI
+
+sneak + rightclick in air to use the interface on yourself
