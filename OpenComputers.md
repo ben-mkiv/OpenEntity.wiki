@@ -8,3 +8,5 @@ Upgrade Components for OpenComputers allow you to use entity features from the c
 
 ### [Upgrades](OpenComputers_Upgrades)
 * [Entity Controller](OpenComputers_Upgrades_EntityController)
+* [Inventory Controller](OpenComputers_Upgrades_InventoryController)
+* [Redstone Controller](OpenComputers_Upgrades_RedstoneController)
