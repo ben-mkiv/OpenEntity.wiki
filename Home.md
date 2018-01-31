@@ -15,8 +15,8 @@ curseForge:
 @gigaherz & ordinastie for their help and patience ;)
 
 @autors/teams of the following mods for sharing their source
-* openComputers https://github.com/MightyPirates/OpenComputers
-* computronics https://github.com/asiekierka/Computronics
-* oc-minecarts https://github.com/feldim2425/OC-Minecarts
-* draconic evolution https://github.com/brandon3055/Draconic-Evolution
+* [openComputers](https://github.com/MightyPirates/OpenComputers)
+* [computronics](https://github.com/asiekierka/Computronics)
+* [oc-minecarts](https://github.com/feldim2425/OC-Minecarts)
+* [draconic evolution](https://github.com/brandon3055/Draconic-Evolution)
 
