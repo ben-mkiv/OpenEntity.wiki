@@ -1,3 +1,5 @@
+![redstoneController](https://i.imgur.com/DYjaEeu.png)
+
 # Redstone Controller
 
 OpenComputer Component
