@@ -1,6 +1,7 @@
 ## [Introduction](Home)
 
 ## [OpenEntity Tool](OpenEntityTool)
+## [DNA Tool](DNATool)
 
 ## [Interfaces](Interfaces)
 * [Authority](Interface_Authority)
