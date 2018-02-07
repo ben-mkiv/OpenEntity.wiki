@@ -13,6 +13,6 @@ XP Levels | Distance/Pearl | max Distance | Multidimensional
 `<10` | `16` | `128` | `no`
 
 
-### OpenComputers Functions
+### OpenComputers
 
-to use the teleport functions with OpenComputers you need a [Entity Controller](OpenComputers_Upgrades_EntityController)
+supported by [Entity Controller](OpenComputers_Upgrades_EntityController)
