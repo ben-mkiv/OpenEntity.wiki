@@ -5,7 +5,7 @@ allows teleporting of entities.
 Enderpearls act as fuel and can be inserted through the GUI.
 
 XP Levels | Distance/Pearl | max Distance | Multidimensional
---- | --- | --- | ---
+---: | ---: | ---: | :---:
 `>=40` | `infinite` | `infinite` | `yes`
 `>=30` | `128` | `1024` | `no`
 `>=20` | `64` | `512` | `no`
