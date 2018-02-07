@@ -7,6 +7,5 @@ adds a inventory to the entity. default size is 36
 * 1 Block Magnet Range / 2 Levels of XP (capped at 16 Blocks)
 
 
-# OpenComputers
-
+### OpenComputers
 supported by [Inventory Controller](OpenComputers_Upgrades_InventoryController)
