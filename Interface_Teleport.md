@@ -4,7 +4,14 @@ allows teleporting of entities.
 
 Enderpearls act as fuel and can be inserted through the GUI.
 
-The cost of a teleport is 1 ender pearl for 16blocks. while the distance is currently limited to 128 blocks in the same dimension.
+XP Levels | Distance/Pearl | max Distance | Multidimensional
+--- | --- | --- | ---
+`>=40` | `infinite` | `infinite` | `yes`
+`>=30` | `128` | `1024` | `no`
+`>=20` | `64` | `512` | `no`
+`>=10` | `32` | `256` | `no`
+`<10` | `16` | `128` | `no`
+
 
 ### OpenComputers Functions
 
