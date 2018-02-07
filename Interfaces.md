@@ -1,8 +1,8 @@
 ![Interfaces](https://i.imgur.com/MJv5XpD.png)
 
 ## Interfaces
-
 Interfaces activate new features for Entities, use the [OpenEntity Tool](OpenEntityTool) to add Interfaces to a Entity (actually Players, Minecarts and Mobs are supported)
+
 
 
 * [Authority](Interface_Authority)
