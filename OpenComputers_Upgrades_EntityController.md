@@ -13,6 +13,7 @@ OpenComputer Component
 access to teleport functions requires [Teleport Interface](Interface_Teleport)
 
 * (boolean) `entityController.teleport(x, y, z)`
+* (boolean) `entityController.teleport(x, y, z, dimensionID)`
 * (integer) `entityController.getFuel()`
 * (integer) `entityController.getRange()`
 * (boolean) `entityController.canTeleportMultidimensional()`
