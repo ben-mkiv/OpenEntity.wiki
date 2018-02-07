@@ -2,6 +2,7 @@
 
 ## [OpenEntity Tool](OpenEntityTool)
 ## [DNA Tool](DNATool)
+## [Remote](Remote)
 
 ## [Interfaces](Interfaces)
 * [Authority](Interface_Authority)
