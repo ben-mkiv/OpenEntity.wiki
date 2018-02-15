@@ -6,6 +6,14 @@ The [OpenComputers Interface](Interface_OpenComputers) is required to enable the
 
 Upgrade Components for OpenComputers allow you to use entity features from the computer.
 
+XP Levels | Component Slots | Tier
+---: | :---: | :---:
+`>=40` | `9` | `3`
+`>=30` | `8` | `2`
+`>=20` | `7` | `2`
+`<20` | `6` | `1`
+
+
 ### [Upgrades](OpenComputers_Upgrades)
 * [Entity Controller](OpenComputers_Upgrades_EntityController)
 * [Inventory Controller](OpenComputers_Upgrades_InventoryController)
