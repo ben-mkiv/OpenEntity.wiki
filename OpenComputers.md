@@ -4,7 +4,7 @@ OpenEntity allows to attach OpenComputers support to Entities.
 
 The [OpenComputers Interface](Interface_OpenComputers) is required to enable the feature.
 
-Upgrade Components for OpenComputers allow you to use entity features from the computer.
+Upgrade Components for OpenComputers allow you to use interface features from the computer.
 
 XP Levels | Component Slots | Tier
 ---: | :---: | :---:
