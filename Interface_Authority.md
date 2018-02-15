@@ -1,12 +1,12 @@
 # Authority Interface
 
 ### features
+* protects from unauthorized access (only owner can access the Entity with the OpenEntity Tool)
 * rename entities
 * move mobs
 * modify mob AI tasks
-* modify home points
+* modify home point
 
 todo:
-* improve task ai stuff
-* add homes
-* interface for tamed entities (sitting, set/remove owner?)
+* add multiple homes
+* add task generator
