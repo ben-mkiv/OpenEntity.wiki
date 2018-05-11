@@ -5,3 +5,7 @@
 allows remote access to some entity functions/informations
 * link with rightclick on entity
 * unlink with sneak + rightclick
+
+
+
+* use the remote on a [Entity Proxy](EntityProxy) to link the Proxy
