@@ -1,7 +1,9 @@
 # Cosmetic Interface
 
-not implemented yet
+gives access to glow function through the openComputers Entity Controller
 
 todo:
 * provide mod api
 * oc integration (lightcolor)
+* particles(?)
+* ...
