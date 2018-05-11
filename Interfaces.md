@@ -7,8 +7,8 @@ Interfaces activate new features for Entities, use the [OpenEntity Tool](OpenEnt
 
 * [Authority](Interface_Authority)
 * [Cosmetic](Interface_Cosmetic)
-* [Creative](Interface_Creative)
 * [Energy](Interface_Energy)
+* [Experience](Interface_Experience)
 * [Fluids](Interface_Fluids)
 * [Hotkeys](Interface_Hotkeys)
 * [Info](Interface_Info)
