@@ -1,5 +1,7 @@
 # OpenComputers
 
+![](https://i.imgur.com/tAbnEG0.png)
+
 OpenEntity allows to attach OpenComputers Server Board support to Entities.
 
 The [OpenComputers Interface](Interface_OpenComputers) is required to enable the feature.
