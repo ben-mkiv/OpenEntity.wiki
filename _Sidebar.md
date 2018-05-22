@@ -9,6 +9,7 @@
 * [Authority](Interface_Authority)
 * [Cosmetic](Interface_Cosmetic)
 * [Energy](Interface_Energy)
+* [Equipment](Interface_Equipment)
 * [Experience](Interface_Experience)
 * [Fluids](Interface_Fluids)
 * [Hotkeys](Interface_Hotkeys)
