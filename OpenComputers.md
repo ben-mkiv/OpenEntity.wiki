@@ -8,6 +8,8 @@ The [OpenComputers Interface](Interface_OpenComputers) is required to enable the
 
 [Experience Interface](Interface_Experience) enables several upgrades for the OC Interface
 
+[Energy Interface](Interface_Energy) shares the energy buffer with the entities openComputers instance
+
 XP Levels | Component Slots | Tier
 ---: | :---: | :---:
 `>=40` | `9` | `3`
