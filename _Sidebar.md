@@ -3,6 +3,7 @@
 ## [OpenEntity Tool](OpenEntityTool)
 ## [DNA Tool](DNATool)
 ## [Remote](Remote)
+## [Hotkey](Hotkey)
 ## [Entity Proxy](EntityProxy)
 
 ## [Interfaces](Interfaces)
