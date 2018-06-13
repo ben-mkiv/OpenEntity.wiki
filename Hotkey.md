@@ -6,5 +6,5 @@ allows quick remote access to entity functions
 
 
 * can be used as item (rightclick)
-* can be used as hotkey when placed in the players hotkey interface inventory
+* can be used in the [Hotkeys Interface](Interface_Hotkeys)
 * range to entities is limited to 10 blocks
