@@ -2,6 +2,7 @@
 # OpenEntity Tool
 
 
-interface to interact with entities, rightclick a mob with the tool to open the OpenEntity GUI
+interface to interact with entities, use on a mob to open the OpenEntity GUI
 
-sneak + rightclick in air to use the interface on yourself
+* sneaking while not focusing any entity uses the interface on yourself
+* can be used in the [Hotkeys Interface](Interface_Hotkeys)
