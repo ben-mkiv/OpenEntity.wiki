@@ -1,7 +1,7 @@
 # Hotkey
 
 allows quick remote access to entity functions
-* ##interface only works on players##
+* **interface only works on players**
 * link in hotkey sync slots in the entity gui
 * inventory on the left always shows the players hotkey interface inventory
 
