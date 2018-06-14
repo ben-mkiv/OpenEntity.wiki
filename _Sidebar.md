@@ -8,7 +8,7 @@
 * [DNA Tool](DNATool)
 * [Remote](Remote)
 * [Hotkey](Hotkey)
-* **[Interfaces](Interfaces)**
+* _[Interfaces](Interfaces)_
   * [Authority](Interface_Authority)
   * [Cosmetic](Interface_Cosmetic)
   * [Energy](Interface_Energy)
