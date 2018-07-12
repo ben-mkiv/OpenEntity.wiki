@@ -8,5 +8,4 @@ allows remote access to some entity functions/informations
 
 
 
-* use the remote on a [Entity Proxy](EntityProxy) to link the Proxy
 * can be used in the [Hotkeys Interface](Interface_Hotkeys)
