@@ -11,7 +11,7 @@ charges [Energy Interface](Interface_Energy) of the linked entity (accepts RF/FE
 after placement the proxy is owned and linked to the player who placed it. it can be linked to other entities with a linked [Remote](Remote) in the GUI (Top Slot)
 
 
-Entity Proxy can be accessed by anyone (this will be limited to the owner with the next update)
+Entity Proxy can be accessed by anyone (there will be an option in the config to limit this to the owner)
 
 Available upgrades:
 * Capacity => increases size of the energy buffer
