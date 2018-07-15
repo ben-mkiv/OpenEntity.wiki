@@ -2,11 +2,21 @@
 
 ![](https://i.imgur.com/GqZTwv0.png)
 
-Emmits redstone signal if the linked entity is within range (3 blocks) (requires power to work, RF/FE)
+Power usage: 50 FE/tick
+
+Emmits redstone signal if the linked entity is within range
 
 charges [Energy Interface](Interface_Energy) of the linked entity (accepts RF/FE from any side)
 
-after placement the proxy is owned and linked to the player who placed it. it can be linked to other entities with a linked [Remote](Remote)
+after placement the proxy is owned and linked to the player who placed it. it can be linked to other entities with a linked [Remote](Remote) in the GUI (Top Slot)
 
-The block stores the owner, so only the person who placed it is able to link it to another entity.
+
+Entity Proxy can be accessed by anyone (this will be limited to the owner with the next update)
+
+Available upgrades:
+* Capacity => increases size of the energy buffer
+* Transferrate => increases energy transfer rate of the proxy
+* Range => ...
+* Ender Inventory => allows to extract/insert items from the linked entity through the proxy
+* Ender Tank => same for fluids once they are a thing...
 
