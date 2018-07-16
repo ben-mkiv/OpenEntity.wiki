@@ -8,7 +8,8 @@ curseForge:
 [project](https://minecraft.curseforge.com/projects/openentity), 
 [download](https://minecraft.curseforge.com/projects/openentity/files), 
 [screenshots](https://minecraft.curseforge.com/projects/openentity/images)
-
+[discord](https://discord.gg/b2E2zpt)
+[discussion](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/wip-mods/2910838-wip-openentity-attach-abilities-to-your-mobs)
 
 ### credits / thanks
 
