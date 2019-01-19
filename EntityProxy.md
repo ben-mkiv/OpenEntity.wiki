@@ -27,12 +27,12 @@ Available upgrades:
 returns the Entity Owner Name + UUID
 
 
-`getLinkedEntity():Array`
+`getEntity():Array`
 
 returns the Entity Name + UUID
 
 
-`getEntityDistance():Array`
+`getDistance():Array`
 
 returns if the entity is in range (true/false) and the distance if the entity is in range
 
