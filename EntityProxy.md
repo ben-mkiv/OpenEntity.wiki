@@ -2,7 +2,7 @@
 
 ![](https://i.imgur.com/GqZTwv0.png)
 
-Power usage: 50 FE/tick
+Power usage: 50 FE/tick (accepts forgeEnergy and OpenComputers Energy)
 
 Emmits redstone signal if the linked entity is within range
 
@@ -19,4 +19,20 @@ Available upgrades:
 * Range => ...
 * Ender Inventory => allows to extract/insert items from the linked entity through the proxy
 * Ender Tank => same for fluids once they are a thing...
+
+
+### Methods
+`getOwner():Array`
+
+returns the Entity Owner Name + UUID
+
+
+`getLinkedEntity():Array`
+
+returns the Entity Name + UUID
+
+
+`getEntityDistance():Array`
+
+returns if the entity is in range (true/false) and the distance if the entity is in range
 
