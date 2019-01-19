@@ -29,7 +29,7 @@ returns the Entity Owner Name + UUID
 
 `getEntity():Array`
 
-returns the Entity Name + UUID
+returns the linked Entity Name + UUID
 
 
 `getDistance():Array`
