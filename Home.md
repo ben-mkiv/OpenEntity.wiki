@@ -9,9 +9,6 @@ the wiki is like the mod WIP, so you may find informations in the wiki which are
 [![curseForge Project](http://cf.way2muchnoise.eu/versions/openentity_latest.svg)](https://minecraft.curseforge.com/projects/openentity)
 [![Download](http://cf.way2muchnoise.eu/full_285899_downloads.svg)](https://minecraft.curseforge.com/projects/openentity/files)
 
-[screenshots](https://minecraft.curseforge.com/projects/openentity/images), 
-[discussion](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/wip-mods/2910838-wip-openentity-attach-abilities-to-your-mobs)
-
 ### credits / thanks
 
 @gigaherz & ordinastie for their help and patience ;)
