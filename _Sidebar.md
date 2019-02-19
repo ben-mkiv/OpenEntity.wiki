@@ -2,6 +2,7 @@
 
 ### Blocks
 * [Entity Proxy](EntityProxy)
+* [DNA Device](DNADevice)
 
 ### Items
 * [OpenEntity Tool](OpenEntityTool)
