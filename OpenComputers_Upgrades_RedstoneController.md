@@ -5,6 +5,7 @@
 OpenComputer Component
 
 ### methods
-
-* (integer) `redstoneController.get("south")`
-* (table) `redstoneController.get()`
+```lua
+redstoneController.get(String:side):integer
+redstoneController.get():array
+```
