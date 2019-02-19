@@ -27,7 +27,7 @@ getOwner():array -- returns the Entity Owner Name + UUID
 
 getEntity():array -- returns the linked Entity Name + UUID
 
-getDistance():Array 
+getDistance():array 
 -- returns if the entity is in range (true/false) 
 -- and the distance if the entity is in range
 ```
